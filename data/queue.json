@@ -47,7 +47,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -124,7 +124,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -149,7 +149,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -174,7 +174,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -570,7 +570,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -595,7 +595,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -827,7 +827,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -898,7 +898,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -972,7 +972,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1043,7 +1043,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1143,7 +1143,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1194,7 +1194,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1219,7 +1219,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1267,7 +1267,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1292,7 +1292,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1317,7 +1317,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-29",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1823,6 +1823,118 @@
       "cors_hint": "unknown",
       "source": "public-apis",
       "added_date": "2026-11-21",
+      "failed_attempts": 0
+    },
+    {
+      "name": "12happy",
+      "official_url": "https://github.com/12happyhq/12happy-mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Create uptime monitors and read incidents, uptime and response times from an AI client",
+      "category_hint": "other",
+      "auth_hint": "api-key",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "Cambio Uruguay",
+      "official_url": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "CityOn",
+      "official_url": "https://cityon.pl/asystent-ai",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Polish real estate listings, apartment prices and 950k local businesses with opening hours",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "Disban",
+      "official_url": "https://disban.io/docs",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Check if a signup email is disposable, free, an alias, testing, parked or unknown",
+      "category_hint": "other",
+      "auth_hint": "api-key",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "EU ETF Check",
+      "official_url": "https://api.ucitsfinder.com/",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "Geo Govoy",
+      "official_url": "https://geo.govoy.es/",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Spanish address geocoding, departure-time travel matrices, DGT traffic and AEMET weather on routes",
+      "category_hint": "other",
+      "auth_hint": "api-key",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "Green Screen Memes",
+      "official_url": "https://api.greenscreenmemes.app/mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Search 2,600+ green screen meme video clips by reaction, see trending memes, get ffmpeg recipes",
+      "category_hint": "other",
+      "auth_hint": "oauth",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
+      "failed_attempts": 0
+    },
+    {
+      "name": "InferIndex MCP",
+      "official_url": "https://inferindex.dev/en/mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "LLM API prices by provider: cheapest offer, comparison, history and cost estimates",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-11-29",
       "failed_attempts": 0
     }
   ]
