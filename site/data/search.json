@@ -257,7 +257,7 @@
       ],
       "auth": "none",
       "https": true,
-      "status": "verified"
+      "status": "warning"
     },
     {
       "name": "REST Countries",
