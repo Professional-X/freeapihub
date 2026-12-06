@@ -20,7 +20,7 @@
         "https://open-meteo.com/",
         "https://open-meteo.com/en/docs"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -74,7 +74,7 @@
         "https://docs.github.com/en/rest",
         "https://docs.github.com/en/rest"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -128,7 +128,7 @@
         "https://restcountries.com/",
         "https://gitlab.com/restcountries/restcountries"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -182,7 +182,7 @@
         "https://frankfurter.dev/",
         "https://frankfurter.dev/docs/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -235,7 +235,7 @@
         "https://pokeapi.co/",
         "https://pokeapi.co/docs/v2"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -261,7 +261,7 @@
       "example_request": null,
       "example_response": null,
       "content_hash": "cb7ac56d0730771d76c4c651b0b82b00c2c0a02f9075b17613d31d9fe769e0c3",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "_official_ok": true,
       "_docs_ok": true,
       "generated_at": "2026-09-19T16:14:07Z",
@@ -289,7 +289,7 @@
         "https://thespacedevs.com/",
         "https://thespacedevs.com/llapi"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -343,7 +343,7 @@
         "https://api.nasa.gov/",
         "https://api.nasa.gov/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -397,7 +397,7 @@
         "https://dictionaryapi.dev/",
         "https://dictionaryapi.dev/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -451,7 +451,7 @@
         "https://date.nager.at/",
         "https://date.nager.at/Api"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -504,7 +504,7 @@
         "https://thedogapi.com/",
         "https://thedogapi.com/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -558,7 +558,7 @@
         "https://www.ipify.org/",
         "https://www.ipify.org/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -610,7 +610,7 @@
         "https://www.alphavantage.co/",
         "https://www.alphavantage.co/documentation/"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -664,7 +664,7 @@
         "https://www.coingecko.com/en/api",
         "https://docs.coingecko.com/reference/introduction"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
@@ -717,7 +717,7 @@
         "https://github.com/HackerNews/API",
         "https://github.com/HackerNews/API"
       ],
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-06",
       "last_researched": "2026-09-19",
       "last_updated": "2026-09-19",
       "date_added": "2026-09-19",
