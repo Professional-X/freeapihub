@@ -257,7 +257,7 @@
       ],
       "auth": "none",
       "https": true,
-      "status": "warning"
+      "status": "temporarily_unavailable"
     },
     {
       "name": "REST Countries",
