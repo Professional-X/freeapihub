@@ -860,6 +860,16 @@
       "failed": 0,
       "skipped": 6,
       "duration_seconds": 8
+    },
+    {
+      "date": "2026-12-13",
+      "discovered": 40,
+      "duplicates": 40,
+      "verified": 15,
+      "published": 0,
+      "failed": 1,
+      "skipped": 6,
+      "duration_seconds": 54
     }
   ]
 }
