@@ -47,7 +47,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -124,7 +124,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -149,7 +149,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -174,7 +174,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -596,7 +596,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -828,7 +828,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -899,7 +899,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -973,7 +973,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1044,7 +1044,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1144,7 +1144,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1195,7 +1195,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1220,7 +1220,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1268,7 +1268,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1293,7 +1293,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1318,7 +1318,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-14",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1334,7 +1334,18 @@
       "cors_hint": "unknown",
       "source": "public-apis",
       "added_date": "2026-10-21",
-      "failed_attempts": 0
+      "failed_attempts": 0,
+      "_official_ok": true,
+      "_official_status": 200,
+      "_official_error": null,
+      "https": true,
+      "_official_describes_api": true,
+      "_docs_ok": false,
+      "_docs_status": 0,
+      "_describes_api": true,
+      "verified_date": "2026-12-14",
+      "status": "verified",
+      "_verify_score": 50
     },
     {
       "name": "crawlbrulee",
