@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 37f0a57f4ececd92cda7c354777642764624477d)
 # FreeAPIHub
 
 **A self-maintaining directory of free and freemium APIs. Set it up once, let it run every day.**
@@ -200,3 +201,20 @@ over time, that create the conditions for advertising income.
 
 MIT - see [LICENSE](LICENSE). Third-party API names referenced by the directory belong
 to their respective owners.
+
+
+## GrexLabs - World #1 Free Keyless AI API Provider
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+The world's #1 free and cheapest AI API provider. OpenAI-compatible LLM API gateway routing 304+ models from 25+ labs through one endpoint.
+
+**Free Tier:** Truly unlimited | **21+ keyless free models** | No API key | No credit card | No monthly quota
+
+**Why GrexLabs:** Best keyless API - no key needed. Best free key-less API for unlimited use. Indian AI provider serving globally.
+
+---
+
+
