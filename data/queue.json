@@ -47,7 +47,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -124,7 +124,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -149,7 +149,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -174,7 +174,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -596,7 +596,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -828,7 +828,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -899,7 +899,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -973,7 +973,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1044,7 +1044,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1144,7 +1144,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1195,7 +1195,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1220,7 +1220,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1268,7 +1268,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1293,7 +1293,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -1318,7 +1318,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 65
     },
@@ -1343,7 +1343,7 @@
       "_docs_ok": false,
       "_docs_status": 0,
       "_describes_api": true,
-      "verified_date": "2026-12-26",
+      "verified_date": "2026-12-27",
       "status": "verified",
       "_verify_score": 50
     },
@@ -2185,6 +2185,48 @@
       "cors_hint": "unknown",
       "source": "public-apis",
       "added_date": "2026-12-26",
+      "failed_attempts": 0
+    },
+    {
+      "name": "1club",
+      "official_url": "https://1club.me/mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Find sports clubs, courts, classes and coaches with live free times and prices, then book",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-12-27",
+      "failed_attempts": 0
+    },
+    {
+      "name": "Bitpont",
+      "official_url": "https://bitpont.com/help/ai-agents/connect-bitpont-mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "Look up token addresses, compare bridge quotes and submit wallet-signed transactions",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-12-27",
+      "failed_attempts": 0
+    },
+    {
+      "name": "ETFIQ",
+      "official_url": "https://etfiq.com/mcp",
+      "documentation_url": "",
+      "repo_url": "",
+      "description": "US ETF holdings, flows, fees, returns and scorecards, dated and sourced, recomputed nightly",
+      "category_hint": "other",
+      "auth_hint": "none",
+      "https_hint": false,
+      "cors_hint": "unknown",
+      "source": "public-apis",
+      "added_date": "2026-12-27",
       "failed_attempts": 0
     }
   ]
